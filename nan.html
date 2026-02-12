@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="¿Me amas?">
+    <meta name="theme-color" content="#ff69b4">
+    <title>¿Me amas?</title>
+    <link rel="stylesheet" href="nan.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Pantalla 1: Pregunta -->
+        <div id="screen-question" class="screen content">
+            <h1>¿Quieres ser mi san valentin?</h1>
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn btn-yes">Sí</button>
+                <button id="no-btn" class="btn btn-no">No</button>
+            </div>
+        </div>
+
+        <!-- Pantalla 2: Carta -->
+        <div id="screen-letter" class="screen content hidden">
+            <div class="letter">
+                <h2>Sabía que dirías que sí ❤️</h2>
+                <p>Te quiero mucho y estoy muy emocionado de estar contigo. Cada día contigo es especial.</p>
+                <div class="countdown">
+                    <h3>Faltan para San Valentín:</h3>
+                    <div class="timer">
+                        <div class="time-unit">
+                            <span id="days">0</span>
+                            <p>Días</p>
+                        </div>
+                        <div class="time-unit">
+                            <span id="hours">0</span>
+                            <p>Horas</p>
+                        </div>
+                        <div class="time-unit">
+                            <span id="minutes">0</span>
+                            <p>Minutos</p>
+                        </div>
+                        <div class="time-unit">
+                            <span id="seconds">0</span>
+                            <p>Segundos</p>
+                        </div>
+                    </div>
+                </div>
+                <button id="back-btn" class="btn btn-back">Volver</button>
+            </div>
+        </div>
+    </div>
+    <script src="nan.js"></script>
+</body>
+</html>
+</body>
+</html>
